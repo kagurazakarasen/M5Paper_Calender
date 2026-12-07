@@ -1,5 +1,7 @@
 # M5Paper 月間カレンダー
 
+<img width="664" height="1178" alt="image" src="https://github.com/user-attachments/assets/395a8815-17ba-4ba1-b5e9-04df65a51953" />
+
 初代 M5Paper（ESP32 / 540×960 電子ペーパー）向けの単純な時計・月間カレンダーです。日曜始まりで、今日の日付を黒丸で表示します。時計は分が変わったときだけ、日付とカレンダーは日付が変わったときだけ更新します。
 
 ## 準備と書き込み
